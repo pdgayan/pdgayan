@@ -1,6 +1,6 @@
 # Hello, World! 👋
 
-**Cloud Engineer by profession.**
+** A Cloud Engineer by profession.**
 
   - [LinkedIn](https://www.linkedin.com/in/gayan98/)
   - [Video](https://www.youtube.com/@opsnotecloud/videos)
